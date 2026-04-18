@@ -1,113 +1,235 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="4" passed="3" failed="1" skipped="0">
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-18T18:01:37 IST" name="Default suite" finished-at="2026-04-18T18:02:16 IST" duration-ms="38644">
+  <suite started-at="2026-04-18T20:50:08 IST" name="Default suite" finished-at="2026-04-18T20:51:38 IST" duration-ms="89924">
     <groups>
     </groups>
-    <test started-at="2026-04-18T18:01:37 IST" name="Default test" finished-at="2026-04-18T18:02:16 IST" duration-ms="38644">
+    <test started-at="2026-04-18T20:50:08 IST" name="Default test" finished-at="2026-04-18T20:51:38 IST" duration-ms="89924">
       <class name="tests.LoginTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:01:37 IST" name="setUp" finished-at="2026-04-18T18:01:39 IST" duration-ms="1879" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:08 IST" name="setUp" finished-at="2026-04-18T20:50:11 IST" duration-ms="2695" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="setUpPage()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:01:39 IST" name="setUpPage" finished-at="2026-04-18T18:01:42 IST" duration-ms="2788" status="PASS">
+        <test-method is-config="true" signature="setUpPage()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:11 IST" name="setUpPage" finished-at="2026-04-18T20:50:13 IST" duration-ms="2025" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpPage -->
-        <test-method signature="testInvalidPassword()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:01:42 IST" name="testInvalidPassword" finished-at="2026-04-18T18:01:53 IST" duration-ms="11054" status="PASS">
+        <test-method signature="testInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:13 IST" name="testInvalidLogin" description="Invalid credentials should show error message" data-provider="invalidLoginData" finished-at="2026-04-18T20:50:24 IST" duration-ms="11044" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wronguser]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Password123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Your username is invalid!]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testInvalidPassword -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:01:53 IST" name="tearDown" finished-at="2026-04-18T18:01:53 IST" duration-ms="289" status="PASS">
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:24 IST" name="tearDown" finished-at="2026-04-18T20:50:24 IST" duration-ms="214" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:01:53 IST" name="setUp" finished-at="2026-04-18T18:01:54 IST" duration-ms="851" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:24 IST" name="setUp" finished-at="2026-04-18T20:50:25 IST" duration-ms="680" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="setUpPage()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:01:54 IST" name="setUpPage" finished-at="2026-04-18T18:01:56 IST" duration-ms="2358" status="PASS">
+        <test-method is-config="true" signature="setUpPage()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:25 IST" name="setUpPage" finished-at="2026-04-18T20:50:27 IST" duration-ms="2015" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpPage -->
-        <test-method signature="testInvalidUsername()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:01:56 IST" name="testInvalidUsername" finished-at="2026-04-18T18:02:08 IST" duration-ms="11145" status="PASS">
+        <test-method signature="testInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:27 IST" name="testInvalidLogin" description="Invalid credentials should show error message" data-provider="invalidLoginData" finished-at="2026-04-18T20:50:38 IST" duration-ms="10910" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[student]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrongpass]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Your password is invalid!]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testInvalidUsername -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:02:08 IST" name="tearDown" finished-at="2026-04-18T18:02:08 IST" duration-ms="221" status="PASS">
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:38 IST" name="tearDown" finished-at="2026-04-18T20:50:38 IST" duration-ms="187" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:02:08 IST" name="setUp" finished-at="2026-04-18T18:02:09 IST" duration-ms="1052" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:38 IST" name="setUp" finished-at="2026-04-18T20:50:39 IST" duration-ms="811" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="setUpPage()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:02:09 IST" name="setUpPage" finished-at="2026-04-18T18:02:11 IST" duration-ms="2482" status="PASS">
+        <test-method is-config="true" signature="setUpPage()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:39 IST" name="setUpPage" finished-at="2026-04-18T20:50:41 IST" duration-ms="1945" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpPage -->
-        <test-method signature="testPageTitle()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:02:11 IST" name="testPageTitle" finished-at="2026-04-18T18:02:11 IST" duration-ms="15" status="FAIL">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[expected [true] but found [false]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.failNotEquals(Assert.java:1578)
-at org.testng.Assert.assertTrue(Assert.java:57)
-at org.testng.Assert.assertTrue(Assert.java:67)
-at tests.LoginTest.testPageTitle(LoginTest.java:42)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+        <test-method signature="testInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:41 IST" name="testInvalidLogin" description="Invalid credentials should show error message" data-provider="invalidLoginData" finished-at="2026-04-18T20:50:51 IST" duration-ms="10849" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Password123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Your username is invalid!]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testPageTitle -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:02:11 IST" name="tearDown" finished-at="2026-04-18T18:02:11 IST" duration-ms="135" status="PASS">
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:51 IST" name="tearDown" finished-at="2026-04-18T20:50:52 IST" duration-ms="218" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:02:11 IST" name="setUp" finished-at="2026-04-18T18:02:12 IST" duration-ms="737" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:52 IST" name="setUp" finished-at="2026-04-18T20:50:53 IST" duration-ms="812" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="setUpPage()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:02:12 IST" name="setUpPage" finished-at="2026-04-18T18:02:14 IST" duration-ms="2072" status="PASS">
+        <test-method is-config="true" signature="setUpPage()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:53 IST" name="setUpPage" finished-at="2026-04-18T20:50:55 IST" duration-ms="2206" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpPage -->
-        <test-method signature="testSuccessfulLogin()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:02:14 IST" name="testSuccessfulLogin" finished-at="2026-04-18T18:02:16 IST" duration-ms="1355" status="PASS">
+        <test-method signature="testInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:50:55 IST" name="testInvalidLogin" description="Invalid credentials should show error message" data-provider="invalidLoginData" finished-at="2026-04-18T20:51:06 IST" duration-ms="11014" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[student]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Your password is invalid!]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:51:06 IST" name="tearDown" finished-at="2026-04-18T20:51:06 IST" duration-ms="152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:51:06 IST" name="setUp" finished-at="2026-04-18T20:51:07 IST" duration-ms="688" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpPage()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:51:07 IST" name="setUpPage" finished-at="2026-04-18T20:51:09 IST" duration-ms="2164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpPage -->
+        <test-method signature="testInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:51:09 IST" name="testInvalidLogin" description="Invalid credentials should show error message" data-provider="invalidLoginData" finished-at="2026-04-18T20:51:20 IST" duration-ms="11013" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Password123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Your username is invalid!]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:51:20 IST" name="tearDown" finished-at="2026-04-18T20:51:20 IST" duration-ms="187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:51:20 IST" name="setUp" finished-at="2026-04-18T20:51:21 IST" duration-ms="753" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpPage()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:51:21 IST" name="setUpPage" finished-at="2026-04-18T20:51:23 IST" duration-ms="1905" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpPage -->
+        <test-method signature="testInvalidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:51:23 IST" name="testInvalidLogin" description="Invalid credentials should show error message" data-provider="invalidLoginData" finished-at="2026-04-18T20:51:34 IST" duration-ms="10929" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Student]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Password123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Your username is invalid!]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:51:34 IST" name="tearDown" finished-at="2026-04-18T20:51:34 IST" duration-ms="203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:51:34 IST" name="setUp" finished-at="2026-04-18T20:51:34 IST" duration-ms="665" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpPage()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:51:34 IST" name="setUpPage" finished-at="2026-04-18T20:51:37 IST" duration-ms="2229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpPage -->
+        <test-method signature="testSuccessfulLogin(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:51:37 IST" name="testSuccessfulLogin" description="Valid credentials should login successfully" data-provider="validLoginData" finished-at="2026-04-18T20:51:38 IST" duration-ms="1243" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[student]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Password123]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testSuccessfulLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@34123d65]" started-at="2026-04-18T18:02:16 IST" name="tearDown" finished-at="2026-04-18T18:02:16 IST" duration-ms="161" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@7b2bbc3]" started-at="2026-04-18T20:51:38 IST" name="tearDown" finished-at="2026-04-18T20:51:38 IST" duration-ms="110" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
