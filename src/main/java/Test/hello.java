@@ -12,7 +12,7 @@ public class hello {
 		
 		WebDriver driver = new ChromeDriver();
 		
-		driver.manage().timeouts().implicitlyWait(Duration.ofMillis(500));
+		driver.manage().timeouts().implicitlyWait(Duration.ofMillis(1000));
 		driver.manage().window().maximize();
 		
 		driver.get("https://admin-demo.nopcommerce.com/login?returnUrl=%2Fadmin%2F");
